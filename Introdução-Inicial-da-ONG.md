@@ -1,4 +1,4 @@
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para começar estamos falando de uma organização não governamental, sem fins lucrativos, constituídas formalmente e autonomamente, com o objetivo de contribuir para o desenvolvimento e empreendedorismo humano, ainda sim tocando no âmbito sócio educacional e cultural, revertendo o quadro de exclusão sócio educacional. A ONG pretende destacar-se pelo seu compromisso, sua atuação junta de sustentabilidade, ética e transparência nos negócios.* 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Para começar estamos falando de uma organização não governamental, sem fins lucrativos, constituídas formalmente e autonomamente, com o objetivo de contribuir para o desenvolvimento e empreendedorismo humano, ainda sim tocando no âmbito sócio educacional e cultural, revertendo o quadro de exclusão sócio educacional. A ONG pretende destacar-se pelo seu compromisso, sua atuação junta de sustentabilidade, ética e transparência nos negócios.
 
 ***
 
