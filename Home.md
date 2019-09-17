@@ -5,3 +5,4 @@
 
 [Introdução Inicial da ONG](https://github.com/Lucas-ef/Ong-Projeto1/wiki/Introdu%C3%A7%C3%A3o-Inicial-da-ONG)
 
+[Levantamento de Dados](https://github.com/Lucas-ef/Ong-Projeto1/wiki/Levanta-mento-de-dados)
