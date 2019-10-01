@@ -1,5 +1,5 @@
 Diagrama Caso de Uso
-![](http://s3.us-south.cloud-object-storage.appdomain.cloud/proj-ong/casosdeuso.png)
+![](https://imgur.com/a/QTFjMi3)
 
 
 Diagrama de Classes
