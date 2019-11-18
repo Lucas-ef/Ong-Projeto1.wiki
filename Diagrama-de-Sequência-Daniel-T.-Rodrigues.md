@@ -6,4 +6,4 @@ aluno Daniel Teixeira Rodrigues (31839010)
 
 
 ## Modificação do diagrama de classes
-![Diagrama de classes](https://ibb.co/9pT8Dxv)
+![Diagrama de classes](https://user-images.githubusercontent.com/45438149/69016680-69dfe980-097f-11ea-9b31-5f8d76d77bae.JPG)
