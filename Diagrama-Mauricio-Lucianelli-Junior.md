@@ -2,12 +2,12 @@
 
 ## Fluxo Principal
 
-![](https://github.com/Lucas-ef/Ong-Projeto1/blob/master/uno.jpeg?raw=true)
+![](https://github.com/Lucas-ef/Ong-Projeto1/blob/master/uno.PNG)
 
 ## Fluxo Alternativo
 
-![](https://github.com/Lucas-ef/Ong-Projeto1/blob/master/dos.jpeg)
+![](https://github.com/Lucas-ef/Ong-Projeto1/blob/master/dos.PNG)
 
 ## Classe de Projeto
 
-![](https://github.com/Lucas-ef/Ong-Projeto1/blob/master/tres.jpeg)
+![](https://github.com/Lucas-ef/Ong-Projeto1/blob/master/tres.PNG)
